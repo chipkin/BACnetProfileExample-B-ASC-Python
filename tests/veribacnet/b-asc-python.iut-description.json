@@ -49,7 +49,7 @@
     "source": "operator"
   },
   "discovered": {
-    "capturedAt": "2026-12-26T02:26:03.138Z",
+    "capturedAt": "2026-12-26T03:13:30.486Z",
     "readDeviceProperties": {
       "applicationSoftwareVersion": "1.0.0",
       "firmwareRevision": "6.4.0",
@@ -408,7 +408,7 @@
         },
         "apduTimeout": {
           "tag": "unsignedInt",
-          "value": 4000
+          "value": 10000
         },
         "applicationSoftwareVersion": {
           "tag": "characterString",
@@ -927,9 +927,9 @@
       "productName": "user-entered",
       "specialFunctionality": "derived"
     },
-    "generatedAt": "2026-12-26T02:26:09.357Z",
-    "modelReviewedAgainst": "2026-12-26T02:26:03.138Z",
-    "snapshotCapturedAt": "2026-12-26T02:26:03.138Z",
+    "generatedAt": "2026-12-26T03:13:35.225Z",
+    "modelReviewedAgainst": "2026-12-26T03:13:30.486Z",
+    "snapshotCapturedAt": "2026-12-26T03:13:30.486Z",
     "testPoints": 10
   },
   "testDatabase": {
