@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T02:26:03.138Z",
+  "capturedAt": "2026-12-26T03:13:30.486Z",
   "target": {
     "address": "127.0.0.2",
     "port": 47850,
@@ -585,7 +585,7 @@
           "status": "ok",
           "value": {
             "tag": "unsignedInt",
-            "value": 4000
+            "value": 10000
           }
         },
         "applicationSoftwareVersion": {
@@ -1449,7 +1449,7 @@
     }
   ],
   "errors": [],
-  "durationMs": 4272,
+  "durationMs": 3625,
   "iam": {
     "deviceInstance": 389003,
     "maxApdu": 1476,
